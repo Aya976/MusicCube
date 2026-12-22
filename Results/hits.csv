@@ -1,0 +1,4 @@
+session,player,song,difficulty,map_type,bpm,latency_offset_ms,note_index,note_beat,note_time_s,lane,pressed_lane,press_time_s,error_ms,frame_error_ms,judgment
+20261221_145813,Player1,Intuit,Easy,Grid,90.00,0.0,0,4.00,2.6667,0,,,,,Miss
+20261221_145813,Player1,Intuit,Easy,Grid,90.00,0.0,1,6.00,4.0000,0,,,,,Miss
+20261221_145813,Player1,Intuit,Easy,Grid,90.00,0.0,2,8.00,5.3333,0,,,,,Miss

@@ -1,0 +1,44 @@
+{
+    "songs": [
+        {
+            "audioFile": "Intuit",
+            "displayName": "Intuit (Slow)",
+            "credit": "\"Intuit\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+            "bpm": 0.0,
+            "firstBeatOffset": -1.0,
+            "estimatedBpm": 90.0,
+            "estimatedOffset": 0.01066666655242443,
+            "confidence": 20.32717514038086
+        },
+        {
+            "audioFile": "Carefree",
+            "displayName": "Carefree (Medium)",
+            "credit": "\"Carefree\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+            "bpm": 0.0,
+            "firstBeatOffset": -1.0,
+            "estimatedBpm": 96.0,
+            "estimatedOffset": 0.026666667312383652,
+            "confidence": 11.295721054077148
+        },
+        {
+            "audioFile": "Airport_Lounge",
+            "displayName": "Airport Lounge (Fast)",
+            "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com), CC BY 4.0",
+            "bpm": 0.0,
+            "firstBeatOffset": -1.0,
+            "estimatedBpm": 130.0,
+            "estimatedOffset": 0.026666667312383652,
+            "confidence": 18.992210388183594
+        },
+        {
+            "audioFile": "Click_Track_120",
+            "displayName": "Click Track 120 (Test)",
+            "credit": "Generated in Audacity (test signal)",
+            "bpm": 0.0,
+            "firstBeatOffset": -1.0,
+            "estimatedBpm": 119.98999786376953,
+            "estimatedOffset": 0.4959999918937683,
+            "confidence": 37.98304748535156
+        }
+    ]
+}

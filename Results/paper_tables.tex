@@ -1,0 +1,33 @@
+% Tempo estimation: published BPM vs. our comb-filter estimate vs. plain autocorrelation
+\begin{table}[t]
+\centering
+\caption{Tempo estimation: published BPM vs. our comb-filter estimate vs. plain autocorrelation}
+\label{tab:tempo}
+\begin{tabular}{lccccccc}
+\hline
+Song & Published BPM & Comb BPM (ours) & Autocorr. BPM & First beat (s) & Confidence & Onsets & Time (ms) \\
+\hline
+Airport\_Lounge & 130 & 130.00 & 130.25 & 0.027 & 18.99 & 547 & 1534 \\
+Carefree & 96 & 96.00 & 95.92 & 0.027 & 11.30 & 951 & 1497 \\
+Click\_Track\_120 & 120 & 119.99 & 119.81 & 0.496 & 37.98 & 115 & 593 \\
+Intuit & 91 & 90.00 & 180.61 & 0.011 & 20.33 & 348 & 780 \\
+\hline
+\end{tabular}
+\end{table}
+
+% Onset detection against the beat grid (tolerance ±50 ms). Recall = beats found; precision = onsets on the half-beat grid
+\begin{table}[t]
+\centering
+\caption{Onset detection against the beat grid (tolerance ±50 ms). Recall = beats found; precision = onsets on the half-beat grid}
+\label{tab:onsets}
+\begin{tabular}{lcccccc}
+\hline
+Song & Beats & Onsets & Recall % & Precision % & F-measure % & Mean |offset| (ms) \\
+\hline
+Airport\_Lounge & 322 & 547 & 97.2 & 57.8 & 72.5 & 3.4 \\
+Carefree & 239 & 951 & 98.3 & 49.4 & 65.8 & 4.1 \\
+Click\_Track\_120 & 113 & 115 & 100.0 & 99.1 & 99.6 & 2.8 \\
+Intuit & 112 & 348 & 99.1 & 64.1 & 77.8 & 3.2 \\
+\hline
+\end{tabular}
+\end{table}

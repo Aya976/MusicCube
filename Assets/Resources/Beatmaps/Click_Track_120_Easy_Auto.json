@@ -1,0 +1,229 @@
+{
+    "songName": "Click_Track_120",
+    "displayName": "Click Track 120 (Test)",
+    "audioFile": "Click_Track_120",
+    "credit": "Generated in Audacity (test signal)",
+    "bpm": 119.98999786376953,
+    "firstBeatOffset": 0.4959999918937683,
+    "difficulty": "Easy",
+    "mapType": "Auto",
+    "laneCount": 2,
+    "notes": [
+        {
+            "beat": 5.0,
+            "lane": 0
+        },
+        {
+            "beat": 7.0,
+            "lane": 0
+        },
+        {
+            "beat": 9.0,
+            "lane": 0
+        },
+        {
+            "beat": 11.0,
+            "lane": 1
+        },
+        {
+            "beat": 13.0,
+            "lane": 1
+        },
+        {
+            "beat": 15.0,
+            "lane": 0
+        },
+        {
+            "beat": 17.0,
+            "lane": 0
+        },
+        {
+            "beat": 19.0,
+            "lane": 1
+        },
+        {
+            "beat": 21.0,
+            "lane": 0
+        },
+        {
+            "beat": 23.0,
+            "lane": 1
+        },
+        {
+            "beat": 25.0,
+            "lane": 0
+        },
+        {
+            "beat": 27.0,
+            "lane": 0
+        },
+        {
+            "beat": 29.0,
+            "lane": 0
+        },
+        {
+            "beat": 31.0,
+            "lane": 1
+        },
+        {
+            "beat": 33.0,
+            "lane": 1
+        },
+        {
+            "beat": 35.0,
+            "lane": 1
+        },
+        {
+            "beat": 37.0,
+            "lane": 0
+        },
+        {
+            "beat": 39.0,
+            "lane": 1
+        },
+        {
+            "beat": 41.0,
+            "lane": 1
+        },
+        {
+            "beat": 43.0,
+            "lane": 1
+        },
+        {
+            "beat": 45.0,
+            "lane": 0
+        },
+        {
+            "beat": 47.0,
+            "lane": 0
+        },
+        {
+            "beat": 49.0,
+            "lane": 0
+        },
+        {
+            "beat": 51.0,
+            "lane": 1
+        },
+        {
+            "beat": 53.0,
+            "lane": 0
+        },
+        {
+            "beat": 55.0,
+            "lane": 1
+        },
+        {
+            "beat": 57.0,
+            "lane": 0
+        },
+        {
+            "beat": 59.0,
+            "lane": 1
+        },
+        {
+            "beat": 61.0,
+            "lane": 1
+        },
+        {
+            "beat": 63.0,
+            "lane": 1
+        },
+        {
+            "beat": 65.0,
+            "lane": 0
+        },
+        {
+            "beat": 67.0,
+            "lane": 0
+        },
+        {
+            "beat": 69.0,
+            "lane": 1
+        },
+        {
+            "beat": 71.0,
+            "lane": 1
+        },
+        {
+            "beat": 73.0,
+            "lane": 1
+        },
+        {
+            "beat": 75.0,
+            "lane": 0
+        },
+        {
+            "beat": 77.0,
+            "lane": 1
+        },
+        {
+            "beat": 79.0,
+            "lane": 1
+        },
+        {
+            "beat": 81.0,
+            "lane": 0
+        },
+        {
+            "beat": 83.0,
+            "lane": 1
+        },
+        {
+            "beat": 85.0,
+            "lane": 1
+        },
+        {
+            "beat": 87.0,
+            "lane": 0
+        },
+        {
+            "beat": 89.0,
+            "lane": 0
+        },
+        {
+            "beat": 91.0,
+            "lane": 1
+        },
+        {
+            "beat": 93.0,
+            "lane": 1
+        },
+        {
+            "beat": 95.0,
+            "lane": 0
+        },
+        {
+            "beat": 97.0,
+            "lane": 0
+        },
+        {
+            "beat": 99.0,
+            "lane": 0
+        },
+        {
+            "beat": 101.0,
+            "lane": 1
+        },
+        {
+            "beat": 103.0,
+            "lane": 0
+        },
+        {
+            "beat": 105.0,
+            "lane": 0
+        },
+        {
+            "beat": 107.0,
+            "lane": 1
+        },
+        {
+            "beat": 109.0,
+            "lane": 0
+        },
+        {
+            "beat": 111.0,
+            "lane": 0
+        }
+    ]
+}

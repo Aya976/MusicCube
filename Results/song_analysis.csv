@@ -1,0 +1,5 @@
+song,length_s,estimated_bpm,autocorr_bpm,estimated_offset_s,confidence,used_bpm,used_offset_s,onsets,analysis_ms,grid_easy,grid_hard,auto_easy,auto_hard
+Airport_Lounge,150.00,130.00,130.25,0.027,18.99,130.00,0.027,547,1534,159,317,125,261
+Carefree,150.00,96.00,95.92,0.027,11.30,96.00,0.027,951,1497,117,233,125,246
+Click_Track_120,58.00,119.99,119.81,0.496,37.98,119.99,0.496,115,593,54,107,54,107
+Intuit,75.26,90.00,180.61,0.011,20.33,90.00,0.011,348,780,53,106,57,110

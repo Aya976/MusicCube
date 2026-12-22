@@ -1,0 +1,309 @@
+{
+    "songName": "Ouroboros",
+    "bpm": 130.0,
+    "firstBeatOffset": 3.0299999713897705,
+    "difficulty": "Easy",
+    "laneCount": 2,
+    "notes": [
+        {
+            "beat": 4.0,
+            "lane": 0
+        },
+        {
+            "beat": 6.0,
+            "lane": 0
+        },
+        {
+            "beat": 8.0,
+            "lane": 0
+        },
+        {
+            "beat": 10.0,
+            "lane": 1
+        },
+        {
+            "beat": 12.0,
+            "lane": 1
+        },
+        {
+            "beat": 14.0,
+            "lane": 0
+        },
+        {
+            "beat": 16.0,
+            "lane": 0
+        },
+        {
+            "beat": 18.0,
+            "lane": 1
+        },
+        {
+            "beat": 20.0,
+            "lane": 0
+        },
+        {
+            "beat": 22.0,
+            "lane": 1
+        },
+        {
+            "beat": 24.0,
+            "lane": 0
+        },
+        {
+            "beat": 26.0,
+            "lane": 0
+        },
+        {
+            "beat": 28.0,
+            "lane": 0
+        },
+        {
+            "beat": 30.0,
+            "lane": 1
+        },
+        {
+            "beat": 32.0,
+            "lane": 1
+        },
+        {
+            "beat": 34.0,
+            "lane": 1
+        },
+        {
+            "beat": 36.0,
+            "lane": 0
+        },
+        {
+            "beat": 38.0,
+            "lane": 1
+        },
+        {
+            "beat": 40.0,
+            "lane": 1
+        },
+        {
+            "beat": 42.0,
+            "lane": 1
+        },
+        {
+            "beat": 44.0,
+            "lane": 1
+        },
+        {
+            "beat": 46.0,
+            "lane": 0
+        },
+        {
+            "beat": 48.0,
+            "lane": 0
+        },
+        {
+            "beat": 50.0,
+            "lane": 0
+        },
+        {
+            "beat": 52.0,
+            "lane": 1
+        },
+        {
+            "beat": 54.0,
+            "lane": 0
+        },
+        {
+            "beat": 56.0,
+            "lane": 1
+        },
+        {
+            "beat": 58.0,
+            "lane": 0
+        },
+        {
+            "beat": 60.0,
+            "lane": 1
+        },
+        {
+            "beat": 62.0,
+            "lane": 1
+        },
+        {
+            "beat": 64.0,
+            "lane": 1
+        },
+        {
+            "beat": 66.0,
+            "lane": 1
+        },
+        {
+            "beat": 68.0,
+            "lane": 1
+        },
+        {
+            "beat": 70.0,
+            "lane": 0
+        },
+        {
+            "beat": 72.0,
+            "lane": 1
+        },
+        {
+            "beat": 74.0,
+            "lane": 1
+        },
+        {
+            "beat": 76.0,
+            "lane": 1
+        },
+        {
+            "beat": 78.0,
+            "lane": 0
+        },
+        {
+            "beat": 80.0,
+            "lane": 1
+        },
+        {
+            "beat": 82.0,
+            "lane": 1
+        },
+        {
+            "beat": 84.0,
+            "lane": 0
+        },
+        {
+            "beat": 86.0,
+            "lane": 1
+        },
+        {
+            "beat": 88.0,
+            "lane": 1
+        },
+        {
+            "beat": 90.0,
+            "lane": 0
+        },
+        {
+            "beat": 92.0,
+            "lane": 0
+        },
+        {
+            "beat": 94.0,
+            "lane": 1
+        },
+        {
+            "beat": 96.0,
+            "lane": 1
+        },
+        {
+            "beat": 98.0,
+            "lane": 0
+        },
+        {
+            "beat": 100.0,
+            "lane": 0
+        },
+        {
+            "beat": 102.0,
+            "lane": 0
+        },
+        {
+            "beat": 104.0,
+            "lane": 1
+        },
+        {
+            "beat": 106.0,
+            "lane": 0
+        },
+        {
+            "beat": 108.0,
+            "lane": 0
+        },
+        {
+            "beat": 110.0,
+            "lane": 1
+        },
+        {
+            "beat": 112.0,
+            "lane": 0
+        },
+        {
+            "beat": 114.0,
+            "lane": 0
+        },
+        {
+            "beat": 116.0,
+            "lane": 1
+        },
+        {
+            "beat": 118.0,
+            "lane": 0
+        },
+        {
+            "beat": 120.0,
+            "lane": 1
+        },
+        {
+            "beat": 122.0,
+            "lane": 0
+        },
+        {
+            "beat": 124.0,
+            "lane": 1
+        },
+        {
+            "beat": 126.0,
+            "lane": 0
+        },
+        {
+            "beat": 128.0,
+            "lane": 0
+        },
+        {
+            "beat": 130.0,
+            "lane": 0
+        },
+        {
+            "beat": 132.0,
+            "lane": 0
+        },
+        {
+            "beat": 134.0,
+            "lane": 0
+        },
+        {
+            "beat": 136.0,
+            "lane": 1
+        },
+        {
+            "beat": 138.0,
+            "lane": 0
+        },
+        {
+            "beat": 140.0,
+            "lane": 1
+        },
+        {
+            "beat": 142.0,
+            "lane": 1
+        },
+        {
+            "beat": 144.0,
+            "lane": 1
+        },
+        {
+            "beat": 146.0,
+            "lane": 0
+        },
+        {
+            "beat": 148.0,
+            "lane": 0
+        },
+        {
+            "beat": 150.0,
+            "lane": 0
+        },
+        {
+            "beat": 152.0,
+            "lane": 0
+        }
+    ]
+}
