@@ -9,7 +9,7 @@ Do all tests on the computer you will demo on. Use the **same headphones** for e
    This gives the "before / after calibration" result.
 
 ## 1. Player tests (hit accuracy + timing error)
-- Players: **at least 5** (the 3 team members plus at least 2 friends or classmates).
+- Players: **at least 5** (the 4 team members plus at least 1 friend or classmate).
 - Each player types their name in **PLAYER** (e.g. P1, P2… – no real names needed).
 - Each player plays, in this order:
 
