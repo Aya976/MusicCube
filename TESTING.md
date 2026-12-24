@@ -9,8 +9,8 @@ Do all tests on the computer you will demo on. Use the **same sound output** (la
    This gives the "before / after calibration" result.
 
 ## 1. Player tests on two laptops at the same time (about 1 hour)
-- **Players:** at least 4 – the 3 team members plus at least 1 friend or classmate (codes P1–P4). With two laptops, two people can test at the same time.
-- **One laptop:** P1, P2, P3, P4 one after another (about 45 min).  **Two laptops:** laptop 1 P1 then P2, laptop 2 P3 then P4.
+- **Players:** the 3 team members (codes P1–P3), as agreed with Prof. Fahmy. With two laptops, two people can test at the same time.
+- **One laptop:** P1, P2, P3 one after another (about 35 min).  **Two laptops:** laptop 1 P1 then P2, laptop 2 P3.
 - Calibrate **each laptop once** before its first player (see step 0), with the same sound output used for the tests.
 - Each player types their code in **PLAYER**, does one practice run and quits it with **Esc** (quit runs are not counted), then plays these 7 runs **to the end**:
 
