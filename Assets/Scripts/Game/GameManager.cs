@@ -331,10 +331,11 @@ public class GameManager : MonoBehaviour
             }
         }
 
+        // Judgement label: fully visible for 0.8 s, then fades out over 0.4 s
         float age = Time.time - popupTime;
-        if (age < 0.6f)
+        if (age < 1.2f)
         {
-            var c = popupColor; c.a = 1f - age / 0.6f;
+            var c = popupColor; c.a = age < 0.8f ? 1f : 1f - (age - 0.8f) / 0.4f;
             UIKit.Shadowed(UIKit.R(0, 360, 1920, 100), popupText, popupStyle, c);
             if (!string.IsNullOrEmpty(popupDetail)) UIKit.Shadowed(UIKit.R(0, 455, 1920, 40), popupDetail, UIKit.Center, new Color(1, 1, 1, c.a));
         }

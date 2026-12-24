@@ -31,12 +31,29 @@ plt.rcParams.update({"figure.dpi": 150, "font.size": 9, "axes.grid": True, "grid
 md, tex = [], []
 
 
+# Results from other laptops: put each laptop's Results folder INSIDE this one,
+# e.g. Results/laptop2/ - its hits.csv, sessions.csv, calibration.csv and frames/ are merged automatically.
+SOURCES = [RES] + sorted(d for d in glob.glob(os.path.join(RES, "*"))
+                        if os.path.isdir(d) and os.path.basename(d) not in ("figures", "frames"))
+
+
 def read(name):
-    p = os.path.join(RES, name)
-    if not os.path.exists(p):
-        return []
-    with open(p, newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(line for line in f if not line.startswith("#")))
+    rows = []
+    for src in SOURCES:
+        p = os.path.join(src, name)
+        if not os.path.exists(p):
+            continue
+        with open(p, newline="", encoding="utf-8") as f:
+            rows += list(csv.DictReader(line for line in f if not line.startswith("#")))
+    return rows
+
+
+def frames_file(session):
+    for src in SOURCES:
+        p = os.path.join(src, "frames", f"frames_{session}.csv")
+        if os.path.exists(p):
+            return p
+    return None
 
 
 def num(x, default=float("nan")):
@@ -71,6 +88,7 @@ sessions = [s for s in read("sessions.csv") if s.get("completed") == "1"]
 hits = read("hits.csv")
 completed_ids = {s["session"] for s in sessions}
 hits = [h for h in hits if h["session"] in completed_ids]
+print(f"Reading: {', '.join(os.path.relpath(x, RES) for x in SOURCES)}")
 print(f"{len(sessions)} completed sessions, {len(hits)} tiles")
 
 if hits:
@@ -146,8 +164,8 @@ if sessions:
     # Frame-time distribution of all sessions
     fts = []
     for s in sessions:
-        p = os.path.join(RES, "frames", f"frames_{s['session']}.csv")
-        if os.path.exists(p):
+        p = frames_file(s["session"])
+        if p:
             with open(p, newline="") as f:
                 fts += [num(r["delta_ms"]) for i, r in enumerate(csv.DictReader(f)) if i > 0]
     if fts:
@@ -184,7 +202,7 @@ if cal:
         save(fig, "calibration.png")
 
 # ----------------------------------------------------------------- 4. sync drift test
-for p in sorted(glob.glob(os.path.join(RES, "sync_test_*.csv"))):
+for p in sorted(q for src in SOURCES for q in glob.glob(os.path.join(src, "sync_test_*.csv"))):
     with open(p, newline="") as f:
         lines = f.readlines()
     meta = lines[0].strip("# \n") if lines and lines[0].startswith("#") else ""
@@ -209,9 +227,26 @@ for p in sorted(glob.glob(os.path.join(RES, "sync_test_*.csv"))):
     name = os.path.basename(p).replace(".csv", ".png")
     save(fig, name)
     stalls = sum(1 for r in rows if r["stall"] == "1")
-    md.append(f"\n**{os.path.basename(p)}** ({meta}): final drift frame clock {fd[-1]:+.0f} ms, raw dsp {rd[-1]:+.1f} ms, "
-              f"smoothed {sd[-1]:+.1f} ms; jitter (SD of frame-to-frame change) raw {np.std(np.diff(rd)):.2f} ms vs smoothed "
-              f"{np.std(np.diff(sd)):.2f} ms; lag spikes: {stalls}.")
+    # Smoothness: how much each clock's step differs from the real time that passed (ms), lag-spike frames excluded
+    rt = np.array([num(r["realtime_s"]) for r in rows])
+    st = np.array([r["stall"] == "1" for r in rows])
+    clocks = {"frame": "frame_clock_s", "raw": "raw_dsp_s", "smoothed": "smoothed_s"}
+    jit = {}
+    ok = (~st[1:]) & (~st[:-1]) & (np.diff(rt) < 0.1)
+    for k, col in clocks.items():
+        c = np.array([num(r[col]) for r in rows])
+        jit[k] = 1000 * np.std((np.diff(c) - np.diff(rt))[ok])
+    raw_c = np.array([num(r["raw_dsp_s"]) for r in rows])
+    steps = np.diff(raw_c)[np.diff(raw_c) > 1e-6]
+    sm_abs = np.array([num(r["smoothed_drift_ms"]) for r in rows])
+    table(f"Clock comparison ({os.path.basename(p)}: {meta})",
+          ["Clock", "Drift at end (ms)", "Step jitter SD (ms)"],
+          [["Frame clock (sum of Time.deltaTime)", f"{fd[-1]:+.0f}", f"{jit['frame']:.2f}"],
+           ["Raw audio clock (dspTime)", f"{rd[-1]:+.1f}", f"{jit['raw']:.2f}"],
+           ["Smoothed audio clock (ours)", f"{sd[-1]:+.1f}", f"{jit['smoothed']:.2f}"]],
+          "tab:sync")
+    md.append(f"\nLag spikes: {stalls}; frames: {len(rows)}; dspTime update step (median): {1000*np.median(steps):.1f} ms; "
+              f"smoothed clock vs playback position: mean {sm_abs.mean():+.1f} ms, SD {sm_abs.std():.1f} ms.")
 
 # ----------------------------------------------------------------- 5. beat detection
 analysis = read("song_analysis.csv")

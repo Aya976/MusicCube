@@ -2,6 +2,7 @@
 
 Multimedia & Virtual Reality – Final Project (Track A, Topic 01: *Music Cube: Interactive Rhythm Game*)
 Academic year 2026–2027 · Supervisor: Prof. Omar Fahmy
+Computer Engineering Department, College of Engineering, Arab Academy for Science, Technology and Maritime Transport (AASTMT), Cairo, Egypt
 
 **Team:** Aya Ashraf (221005818) · Habiba Ziad (221006514) · Marwan Ehab (221004419) · Ali Hazem ([ID])
 

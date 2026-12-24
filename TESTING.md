@@ -1,6 +1,6 @@
 # MusicCube – Test procedure (for the evaluation in the paper)
 
-Do all tests on the computer you will demo on. Use the **same headphones** for every test. Close other programs.
+Do all tests on the computer you will demo on. Use the **same sound output** (laptop speakers) for every test, at the same volume. Close other programs.
 
 ## 0. Before testing (once per computer)
 1. Unity: MusicCube → 1. Analyze Songs + Generate Beatmaps. Keep the window text (or `Results/song_analysis.csv`).
@@ -8,10 +8,11 @@ Do all tests on the computer you will demo on. Use the **same headphones** for e
 3. **Calibrate:** CALIBRATE → tap Space on every click → **SAVE + CHECK** → tap again → **KEEP + MENU**.
    This gives the "before / after calibration" result.
 
-## 1. Player tests (hit accuracy + timing error)
-- Players: **at least 5** (the 4 team members plus at least 1 friend or classmate).
-- Each player types their name in **PLAYER** (e.g. P1, P2… – no real names needed).
-- Each player plays, in this order:
+## 1. Player tests on two laptops at the same time (about 1 hour)
+- **Players:** the 4 team members (codes P1–P4). Two people test at the same time, one on each laptop.
+- **Laptop 1** (yours, in Unity): P1 then P2.  **Laptop 2** (the .exe or Unity): P3 then P4.
+- Calibrate **each laptop once** before its first player (see step 0), with the same sound output used for the tests.
+- Each player types their code in **PLAYER**, does one practice run and quits it with **Esc** (quit runs are not counted), then plays these 7 runs **to the end**:
 
 | # | Song | Difficulty | Beatmap |
 |---|---|---|---|
@@ -21,14 +22,17 @@ Do all tests on the computer you will demo on. Use the **same headphones** for e
 | 4 | Carefree (medium) | Hard | Grid |
 | 5 | Airport Lounge (fast) | Easy | Grid |
 | 6 | Airport Lounge (fast) | Hard | Grid |
-| 7 | Carefree (medium) | Easy | **Auto** |
-| 8 | Carefree (medium) | Hard | **Auto** |
+| 7 | Carefree (medium) | Hard | **Auto** |
 
-- One practice run on any song first (not counted: press Esc to quit it – runs you quit are marked as not completed and are ignored by the analysis).
-- Each song is 2.5 minutes, so one player needs about 25 minutes.
+## 2. Collect laptop 2's results
+- Laptop 2 writes its own `Results` folder: next to `MusicCube.exe` (build), or inside its MusicCube project folder (Unity).
+- Copy that whole folder into **your** `MusicCube/Results/` and rename it **`laptop2`**, so you get `MusicCube/Results/laptop2/hits.csv`, `.../sessions.csv`, `.../frames/`.
+- The analysis script merges it automatically, and the two laptops give the frame-rate comparison.
 
-## 2. Frame rate on 2 computers
-Play one song (e.g. Carefree Hard Grid) on a **second laptop** too. The FPS is saved automatically in `sessions.csv`. Then copy that laptop's `Results/hits.csv`, `sessions.csv` and `frames/` into the main `Results` folder (append the rows of the CSV files, keep one header).
+### Making the .exe for laptop 2 (no Unity needed there)
+1. In Unity: **File → Build Profiles** → select **Windows** → check that **Scenes/Game** is ticked in the scene list → **Build**.
+2. Choose a new empty folder **outside** the project, e.g. `D:\semester 9\multimedia and VR\projects\final\Build` (5–10 min).
+3. Zip the whole Build folder → copy to laptop 2 (USB/Drive) → unzip → run **MusicCube.exe**.
 
 ## 3. Sync drift test
 1. Menu: select **Carefree**, make sure **SYNC TEST LAG SPIKES: ON**.
