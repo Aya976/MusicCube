@@ -9,8 +9,8 @@ Do all tests on the computer you will demo on. Use the **same sound output** (la
    This gives the "before / after calibration" result.
 
 ## 1. Player tests on two laptops at the same time (about 1 hour)
-- **Players:** the 4 team members (codes P1–P4). Two people test at the same time, one on each laptop.
-- **Laptop 1** (yours, in Unity): P1 then P2.  **Laptop 2** (the .exe or Unity): P3 then P4.
+- **Players:** at least 4 – the 3 team members plus at least 1 friend or classmate (codes P1–P4). With two laptops, two people can test at the same time.
+- **One laptop:** P1, P2, P3, P4 one after another (about 45 min).  **Two laptops:** laptop 1 P1 then P2, laptop 2 P3 then P4.
 - Calibrate **each laptop once** before its first player (see step 0), with the same sound output used for the tests.
 - Each player types their code in **PLAYER**, does one practice run and quits it with **Esc** (quit runs are not counted), then plays these 7 runs **to the end**:
 

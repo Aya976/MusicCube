@@ -4,7 +4,7 @@ Multimedia & Virtual Reality – Final Project (Track A, Topic 01: *Music Cube: 
 Academic year 2026–2027 · Supervisor: Prof. Omar Fahmy
 Computer Engineering Department, College of Engineering, Arab Academy for Science, Technology and Maritime Transport (AASTMT), Cairo, Egypt
 
-**Team:** Aya Ashraf (221005818) · Habiba Ziad (221006514) · Marwan Ehab (221004419) · Ali Hazem ([ID])
+**Team:** Aya Ashraf (221005818) · Habiba Ziad (221006514) · Marwan Ehab (221004419)
 
 A cube bounces along a 3D path of tiles, landing on one tile per beat of the music. The player presses the key for the tile's lane at the moment the cube lands. Every press is judged **Perfect / Good / Miss**, scored with a combo multiplier, and logged so we can measure **timing error, hit accuracy and frame rate**.
 
@@ -113,8 +113,7 @@ This creates `Results/figures/*.png`, `Results/summary.md` and `Results/paper_ta
 
 | Member | Technical contribution |
 |---|---|
-| Aya Ashraf (221005818) | Audio and timing: Conductor (audio clock), input timestamps, latency calibration, sync drift test |
-| Ali Hazem ([ID]) | Beat detection: onset detection, tempo/phase estimation, beatmap generation, song analysis tool |
+| Aya Ashraf (221005818) | Audio, timing and beat detection: Conductor (audio clock), input timestamps, calibration, sync drift test, onset detection, tempo/phase estimation, beatmap generation, song analysis tool |
 | Habiba Ziad (221006514) | Gameplay and visuals: tile track, bouncing cube, input timestamps, judgement and scoring, glow, sparks, camera, menus, HUD, results screen |
 | Marwan Ehab (221004419) | Evaluation and delivery: session logging, user tests, analysis script, paper, presentation, demo video, package |
 
