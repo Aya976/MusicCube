@@ -1,5 +1,7 @@
 # MusicCube – Test procedure (for the evaluation in the paper)
 
+> **Protocol actually used for the submitted results (25 Dec 2026):** 3 players (P1–P3) × 3 runs: Intuit, Carefree and Airport Lounge, each on **Easy / Grid**, played to the end, latency offset 0 ms, one laptop. The full 7-run protocol below is the recommended version for future tests.
+
 Do all tests on the computer you will demo on. Use the **same sound output** (laptop speakers) for every test, at the same volume. Close other programs.
 
 ## 0. Before testing (once per computer)

@@ -84,7 +84,10 @@ def save(fig, name):
 
 
 # ----------------------------------------------------------------- 1. gameplay sessions
-sessions = [s for s in read("sessions.csv") if s.get("completed") == "1"]
+import re
+# Only completed runs by test players with codes like P1, P2, P3 (practice runs under other names are ignored)
+PLAYER_RE = re.compile(r"^P\d+$")
+sessions = [s for s in read("sessions.csv") if s.get("completed") == "1" and PLAYER_RE.match(s.get("player", ""))]
 hits = read("hits.csv")
 completed_ids = {s["session"] for s in sessions}
 hits = [h for h in hits if h["session"] in completed_ids]
@@ -103,7 +106,7 @@ if hits:
         ax.axvline(x, color="gray", ls="--", lw=0.8)
     ax.set_xlabel("Timing error (ms)  [negative = early]")
     ax.set_ylabel("Hits")
-    ax.set_title(f"Timing error (n={len(err)}, mean {err.mean():+.1f} ms, SD {err.std(ddof=1):.1f} ms)")
+    ax.set_title(f"Timing error of hits (n={len(err)})\nmean {err.mean():+.1f} ms, SD {err.std(ddof=1):.1f} ms", fontsize=8)
     save(fig, "timing_error_hist.png")
 
     # Per song x difficulty x map type
@@ -180,26 +183,20 @@ if sessions:
 # ----------------------------------------------------------------- 3. calibration
 cal = read("calibration.csv")
 if cal:
-    meas = np.array([num(r["error_ms"]) for r in cal if r["phase"] == "measure"])
-    ver = np.array([num(r["error_ms"]) for r in cal if r["phase"] == "verify"])
+    rounds = defaultdict(list)
+    meta_r = {}
+    for r in cal:
+        key = (r["session"], r["phase"])
+        rounds[key].append(num(r["error_ms"]))
+        meta_r[key] = r["applied_offset_ms"]
     rows = []
-    for name, v in (("Before calibration", meas), ("After calibration", ver)):
-        if len(v):
-            rows.append([name, len(v), f"{np.median(v):+.1f}", f"{v.mean():+.1f}", f"{v.std(ddof=1) if len(v) > 1 else 0:.1f}"])
-    table("Calibration: tap error before and after applying the latency offset",
-          ["Condition", "Taps", "Median (ms)", "Mean (ms)", "SD (ms)"], rows, "tab:calibration")
-    if len(meas) and len(ver):
-        fig, ax = plt.subplots(figsize=(3.5, 2.2))
-        try:
-            ax.boxplot([meas, ver], orientation="horizontal")
-        except TypeError:
-            ax.boxplot([meas, ver], vert=False)
-        ax.set_yticks([1, 2])
-        ax.set_yticklabels(["Before", "After"])
-        ax.axvline(0, color="gray", ls="--", lw=0.8)
-        ax.set_xlabel("Tap error (ms)")
-        ax.set_title("Calibration effect")
-        save(fig, "calibration.png")
+    for (sess, phase), v in sorted(rounds.items()):
+        v = np.array(v)
+        if len(v) < 5:
+            continue   # aborted rounds
+        rows.append([sess, phase, meta_r[(sess, phase)], len(v), f"{np.median(v):+.1f}", f"{v.mean():+.1f}", f"{v.std(ddof=1):.1f}"])
+    table("Calibration rounds (tap error relative to the clicks)",
+          ["Round", "Phase", "Applied offset (ms)", "Taps", "Median (ms)", "Mean (ms)", "SD (ms)"], rows, "tab:calibration")
 
 # ----------------------------------------------------------------- 4. sync drift test
 for p in sorted(q for src in SOURCES for q in glob.glob(os.path.join(src, "sync_test_*.csv"))):
